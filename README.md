@@ -4,7 +4,7 @@ Python-based interactive simulations for teaching biology concepts for middle an
 Interactive Python-based simulations to model and visualize core biology concepts using computational methods:
 1. Enzyme kinetics: Simulations exploring how reaction rates emerge from enzyme–substrate interactions through graphs, also incorporating the effect of temperature.
 2. Diffusion from random walks: Interactive simulations showing how microscopic random motion leads to slow macroscopic diffusion, linking observed behavior to diffusion rates.
-3. Mendelian Genetics Simulator: Models Mendelian inheritance using probabilistic sampling of parental alleles, with bar graphs visualizing resulting phenotype distributions.
+3. Mendelian Genetics Simulator: Models Mendelian inheritance using probabilistic sampling of parental alleles, with bar graphs visualizing resulting phenotype and genotype distributions.
 ## Why
 Many students struggle to understand abstract biological processes through static diagrams.
 This project uses simulations, graph plots and probabilistic models to make these concepts intuitive and interactive.
