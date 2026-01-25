@@ -12,6 +12,7 @@ This project uses simulations, graph plots and probabilistic models to make thes
 The simulations use Python to model biological processes through probability, iteration, and data visualization.
 Interactive controls allow students to explore how changing parameters affects outcomes.
 Just open one of the notebooks, run the code, and tweak parameters to explore.
+Click on the shareable link in the description to access the website with links to all 3 notebooks.
 
 
 
